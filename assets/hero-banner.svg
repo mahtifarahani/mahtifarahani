@@ -1,0 +1,170 @@
+<svg width="900" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#11122E"/>
+      <stop offset="100%" stop-color="#0A1428"/>
+    </linearGradient>
+
+    <radialGradient id="nebula1" cx="20%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070B19" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nebula2" cx="82%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#3B82F6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070B19" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E0E7FF"/>
+      <stop offset="35%" stop-color="#C084FC"/>
+      <stop offset="70%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <linearGradient id="auroraWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#A855F7" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="roundedClip">
+      <rect x="1" y="1" width="898" height="258" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: 3px; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 600; letter-spacing: 0.6px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 600; }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinReverse {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.9; }
+    }
+
+    .star-1 { animation: twinkle 3.2s ease-in-out infinite; }
+    .star-2 { animation: twinkle 4.5s ease-in-out infinite 1.1s; }
+    .star-3 { animation: twinkle 2.8s ease-in-out infinite 0.5s; }
+    .float { animation: floatSlow 5.5s ease-in-out infinite; }
+    .ring-outer { transform-origin: 775px 130px; animation: spinSlow 36s linear infinite; }
+    .ring-inner { transform-origin: 775px 130px; animation: spinReverse 24s linear infinite; }
+    .pulse { animation: pulseGlow 4s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#roundedClip)">
+    <!-- Base Cosmic Background -->
+    <rect width="900" height="260" fill="url(#bgGrad)"/>
+    <rect width="900" height="260" fill="url(#nebula1)"/>
+    <rect width="900" height="260" fill="url(#nebula2)"/>
+
+    <!-- Subtle Starfield -->
+    <circle class="star-1" cx="72" cy="48" r="1.4" fill="#E0E7FF"/>
+    <circle class="star-2" cx="145" cy="92" r="1" fill="#C4B5FD"/>
+    <circle class="star-3" cx="220" cy="36" r="1.6" fill="#38BDF8"/>
+    <circle class="star-1" cx="315" cy="60" r="1.1" fill="#FDE68A"/>
+    <circle class="star-2" cx="430" cy="32" r="1.3" fill="#E0E7FF"/>
+    <circle class="star-3" cx="545" cy="54" r="1.5" fill="#C084FC"/>
+    <circle class="star-1" cx="635" cy="34" r="1.2" fill="#38BDF8"/>
+    <circle class="star-2" cx="845" cy="42" r="1.5" fill="#FDE68A"/>
+    <circle class="star-3" cx="95" cy="215" r="1.3" fill="#38BDF8"/>
+    <circle class="star-1" cx="265" cy="228" r="1.1" fill="#C084FC"/>
+    <circle class="star-2" cx="495" cy="232" r="1.4" fill="#E0E7FF"/>
+    <circle class="star-3" cx="660" cy="218" r="1.2" fill="#FDE68A"/>
+
+    <!-- Aurora Ribbon -->
+    <path class="pulse" d="M-20 198 C 160 148, 320 238, 520 182 C 670 140, 790 212, 920 165 L 920 265 L -20 265 Z" fill="url(#auroraWave)"/>
+
+    <!-- Arcane Crest on Right -->
+    <g opacity="0.9">
+      <g class="ring-outer">
+        <circle cx="775" cy="130" r="76" stroke="#8B5CF6" stroke-width="1.2" stroke-dasharray="6 6" opacity="0.55"/>
+        <circle cx="775" cy="54" r="3" fill="#38BDF8" filter="url(#glow)"/>
+        <circle cx="775" cy="206" r="3" fill="#F59E0B" filter="url(#glow)"/>
+        <circle cx="699" cy="130" r="2.5" fill="#C084FC"/>
+        <circle cx="851" cy="130" r="2.5" fill="#C084FC"/>
+      </g>
+      <g class="ring-inner">
+        <circle cx="775" cy="130" r="54" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="14 8" opacity="0.65"/>
+        <polygon points="775,86 813,152 737,152" stroke="#F59E0B" stroke-width="1.1" fill="none" opacity="0.45"/>
+        <polygon points="775,174 813,108 737,108" stroke="#A855F7" stroke-width="1.1" fill="none" opacity="0.45"/>
+      </g>
+      <g class="float">
+        <circle cx="775" cy="130" r="28" fill="#131636" stroke="url(#borderGrad)" stroke-width="1.6"/>
+        <text x="775" y="137" text-anchor="middle" fill="#E0E7FF" font-size="20" class="mono">&lt;/&gt;</text>
+      </g>
+    </g>
+
+    <!-- Corner Arcane Brackets -->
+    <path d="M22 42 L22 22 L42 22" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+    <path d="M22 218 L22 238 L42 238" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Main Text Content -->
+    <g transform="translate(56, 62)">
+      <!-- Class Pill -->
+      <rect x="0" y="0" width="318" height="26" rx="13" fill="#1E1B4B" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="16" y="17" fill="#C4B5FD" font-size="11.5" class="mono">✦ LVL 6+ ARCANE ENGINEER · TEHRAN, IR</text>
+
+      <!-- Name -->
+      <text x="0" y="72" font-size="42" fill="url(#titleGrad)" class="title" filter="url(#glow)">MAHDI FARAHANI</text>
+
+      <!-- Role -->
+      <text x="2" y="102" font-size="16" fill="#CBD5E1" class="subtitle">
+        Senior Software Engineer  ·  Frontend Architect  ·  AI Tooling Builder
+      </text>
+
+      <!-- Tagline -->
+      <text x="2" y="132" font-size="13" fill="#94A3B8" class="mono">
+        Crafting 120+ component Design Systems, AI Assistants &amp; 3AM Debugging Spells ✨
+      </text>
+
+      <!-- Guild Badges -->
+      <g transform="translate(0, 150)">
+        <rect x="0" y="0" width="218" height="24" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
+        <circle cx="13" cy="12" r="4" fill="#22C55E"/>
+        <text x="25" y="16" fill="#E2E8F0" font-size="11.5" class="mono">DigiExpress (Digikala)</text>
+
+        <rect x="230" y="0" width="210" height="24" rx="6" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.45"/>
+        <circle cx="243" cy="12" r="4" fill="#A855F7"/>
+        <text x="255" y="16" fill="#E2E8F0" font-size="11.5" class="mono">HamrahTel · Consultant</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Glowing Border -->
+  <rect x="1" y="1" width="898" height="258" rx="18" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
