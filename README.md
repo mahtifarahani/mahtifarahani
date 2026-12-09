@@ -1,20 +1,33 @@
 <!-- GitHub Profile README for Mahdi Farahani -->
 <div align="center">
 
-<img src="./assets/hero-banner.svg" alt="Mahdi Farahani — Senior Software Engineer & Arcane Frontend Architect" width="100%" />
+<img src="./assets/hero-banner.png" alt="Mahdi Farahani — Senior Software Engineer & Frontend Architect" width="100%" />
 
 <br />
 
-[![Resume](https://img.shields.io/badge/📜_Scroll_of_Deeds-Resume-7C3AED?style=for-the-badge&logo=flowcv&logoColor=white)](https://flowcv.com/resume/j15rcs18p8)
-[![LinkedIn](https://img.shields.io/badge/🛡️_LinkedIn-Mahdi_Farahani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahdi-farahani-2600871b5)
-[![Telegram](https://img.shields.io/badge/✨_Telegram-@mahtifarahani-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mahtifarahani)
-[![Email](https://img.shields.io/badge/🦉_Owl_Post-Email_Me-D97706?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahtifarahani@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-View_Scroll-7C3AED?style=for-the-badge&logo=flowcv&logoColor=white)](https://flowcv.com/resume/j15rcs18p8)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahdi_Farahani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahdi-farahani-2600871b5)
+[![Telegram](https://img.shields.io/badge/Telegram-@mahtifarahani-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mahtifarahani)
+[![Email](https://img.shields.io/badge/Email-mahtifarahani@gmail.com-D97706?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahtifarahani@gmail.com)
 
 <br />
 
-<img src="./assets/character-sheet.svg" alt="Mahdi Farahani Character Sheet & Arcane Attributes" width="100%" />
+*6+ years crafting high-scale web architecture, 120+ component Design Systems, and AI-powered developer tools — usually with coffee at 3:00 AM.* ✨
 
 </div>
+
+---
+
+## ⚔️ Character Sheet
+
+| Attribute | Lore |
+| :--- | :--- |
+| **Class** | Senior Software Engineer & Frontend Architect |
+| **Current Guilds** | **DigiExpress (Digikala)** (Full-time) · **HamrahTel Group** (Consultant) |
+| **Battle Scale** | `30,000+` daily shipments · `110,000+` SKUs · `2M+` LOC Next.js migration |
+| **Specialties** | Design Systems (`120+` components) · AI Assistants & MCP · PWA/TWA · NestJS & Go |
+| **Academy** | M.Sc. Computer Engineering – Software (Arak Azad University) |
+| **Passive Buff** | `Debugging at 3AM Specialist` 🌙 |
 
 ---
 
@@ -40,7 +53,7 @@
 - **Real-Time Chrome Extension:** Built an audio-processing extension with live translation, reducing latency by **30%**.
 
 <details>
-<summary><b>📜 Expand Earlier Quests & Guild Chronicles</b></summary>
+<summary><b>📜 Earlier Quests & Guild Chronicles</b></summary>
 
 <br />
 
@@ -97,7 +110,5 @@
 ---
 
 <div align="center">
-
-<img src="./assets/footer-banner.svg" alt="Thanks for visiting my realm" width="100%" />
-
+  <sub>✦ <i>"Any sufficiently advanced frontend architecture is indistinguishable from magic."</i> — May your builds be green before 3AM 🌙 ✦</sub>
 </div>
