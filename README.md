@@ -70,6 +70,21 @@
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+      <h3>📚 <a href="https://github.com/mahtifarahani/Hanichi">Hanichi · هنی‌چی</a></h3>
+      <p><sub><code>Go</code> · <code>React</code> · <code>Postgres + pgvector</code> · <code>MCP</code></sub></p>
+      <p>An AI personal learning companion, Persian &amp; RTL from the ground up. From a link, PDF or topic it builds your daily path — lessons, FSRS flashcards, quizzes, coding exercises, two-voice podcasts and study groups — and remembers how you learn. Self-hostable with Docker.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏛️ <a href="https://github.com/mahtifarahani/Bonyad">Bonyad · بنیاد</a></h3>
+      <p><sub><code>TypeScript</code> · <code>shadcn/ui</code> · <code>TanStack</code> · <code>npm</code></sub></p>
+      <p>An open-source UI &amp; admin-panel foundation for bilingual (RTL &amp; LTR) apps — <code>@bonyad/ui</code> with Jalali date pickers and Persian number/money inputs, <code>@bonyad/ravand</code> panel conventions on TanStack, plus MCP servers and a scaffolding CLI. <a href="https://bonyad-landing.vercel.app">Website →</a></p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="33%" valign="top">
       <h3>🧭 <a href="https://github.com/mahtifarahani/orqen">Orqen</a></h3>
       <p><sub><code>Go</code> · <code>Web</code> · <code>AI Orchestration</code></sub></p>
@@ -94,15 +109,15 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,sass,vite,webpack,nodejs,nestjs,go,mongodb,graphql,redux,pnpm,git,vscode&perline=9" alt="Core Tech Stack" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,sass,vite,webpack,nodejs,nestjs,go,postgres,mongodb,docker,graphql,redux,pnpm,git,vscode&perline=10" alt="Core Tech Stack" />
 
 <br /><br />
 
 | Discipline | Spells & Runes |
 | :--- | :--- |
-| **Core & UI Sorcery** | `TypeScript` · `JavaScript (ES6+)` · `React` · `Next.js` · `Tailwind CSS` · `shadcn/ui` · `React Aria` · `PWA / TWA` · `Design Systems` |
-| **State, Data & APIs** | `TanStack Query` · `TanStack Router` · `TanStack Table` · `React Hook Form` · `Zod` · `Jotai` · `Redux` · `GraphQL` · `OpenAPI / Orval` |
-| **Backend & AI Tooling** | `NestJS` · `Node.js` · `Go` · `MongoDB` · `MCP` · `WebSockets` · `AI Streaming & Voice` · `Monorepos` · `Biome` · `Turbopack` |
+| **Core & UI Sorcery** | `TypeScript` · `JavaScript (ES6+)` · `React` · `Next.js` · `Tailwind CSS` · `shadcn/ui` · `Base UI` · `React Aria` · `RTL / Bilingual UI` · `PWA / TWA` · `Design Systems` |
+| **State, Data & APIs** | `TanStack Query` · `TanStack Router` · `TanStack Table` · `TanStack Form` · `React Hook Form` · `Zod` · `Jotai` · `Redux` · `GraphQL` · `OpenAPI / Orval` |
+| **Backend & AI Tooling** | `NestJS` · `Node.js` · `Go` · `PostgreSQL` · `pgvector` · `sqlc` · `MongoDB` · `Docker` · `MCP` · `WebSockets` · `AI Streaming & Voice` · `Monorepos` · `Biome` · `Turbopack` |
 | **Observability** | `PostHog` · `Sentry` · `SigNoz` · `Google Analytics` · `Microsoft Clarity` · `Hotjar` · `Matomo` |
 
 </div>
