@@ -1,7 +1,7 @@
 <!-- GitHub Profile README for Mahdi Farahani -->
 <div align="center">
 
-<img src="./assets/hero-banner.png" alt="Mahdi Farahani — Senior Software Engineer & Frontend Architect" width="100%" />
+<img src="./assets/tehran-at-dusk.png" alt="Mahdi Farahani — Senior Software Engineer & Frontend Architect" width="100%" />
 
 <br />
 
